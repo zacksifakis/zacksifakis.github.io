@@ -47,7 +47,7 @@
                 <div class="hero-actions">
                     <a class="button" href="assets/CV_Zack_Sifakis.pdf" target="_blank" rel="noopener">CV (PDF)</a>
                     <a class="button button-quiet" href="https://github.com/zacksifakis" target="_blank" rel="noopener">GitHub</a>
-                    <a class="button button-quiet" href="https://www.linkedin.com/in/zack-sifakis-193a78366/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="button button-quiet" href="https://www.linkedin.com/in/zack-sifakis/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
         </section>
@@ -65,8 +65,13 @@
             <h2>Research</h2>
             <div class="block-body">
                 <article class="entry">
+                    <h3>Repairing quantized models with AI agents</h3>
+                    <p>AI agents edit the weights of 4-bit quantized LLMs directly, with no gradients or retraining. Agent edits recover a third of the math accuracy lost to quantization, while random edits recover none, and a self-correction routine compiled into unused neurons restores full-precision GSM8K accuracy at zero extra memory.</p>
+                    <p class="meta"><span class="tag">Current work</span></p>
+                </article>
+                <article class="entry">
                     <h3>Selecting among sampled LLM reasoning traces</h3>
-                    <p>Lightweight hidden-state probes recover 34–40% of the headroom over majority voting on AIME across three model families (Qwen3, LFM2.5, DeepSeek-R1-Distill). The work separates coverage from selection and proposes a vote-weighting diagnostic.</p>
+                    <p>Lightweight hidden-state probes recover 34–36% of the headroom over majority voting on AIME across three model families (Qwen3, LFM2.5, DeepSeek-R1-Distill). The work separates coverage from selection and proposes a vote-weighting diagnostic.</p>
                     <p class="meta"><span class="tag">Manuscript in preparation</span></p>
                 </article>
                 <article class="entry">
@@ -93,6 +98,10 @@
         <section class="block" id="projects">
             <h2>Projects</h2>
             <div class="block-body">
+                <article class="entry">
+                    <h3>On-device LLM inference engine</h3>
+                    <p>A from-scratch Objective-C and Metal inference engine that runs Qwen3-0.6B on an M1 MacBook Air, with custom GPU kernels, 4-bit weights and speculative decoding. It runs 3.8x faster than the original model in Apple's MLX.</p>
+                </article>
                 <article class="entry">
                     <h3>Bike Router</h3>
                     <p>Bike routing that follows rider preferences, with live bike-share data and an e-bike battery mode that guarantees a reachable charged bike. Built on weighted Dijkstra and A*.</p>
@@ -122,7 +131,7 @@
                     <dt>Twitter/X</dt>
                     <dd><a href="https://twitter.com/zacksifakis" target="_blank" rel="noopener">@zacksifakis</a></dd>
                     <dt>LinkedIn</dt>
-                    <dd><a href="https://www.linkedin.com/in/zack-sifakis-193a78366/" target="_blank" rel="noopener">Zack Sifakis</a></dd>
+                    <dd><a href="https://www.linkedin.com/in/zack-sifakis/" target="_blank" rel="noopener">Zack Sifakis</a></dd>
                 </dl>
             </div>
         </section>
